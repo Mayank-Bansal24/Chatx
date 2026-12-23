@@ -22,3 +22,6 @@ public/.env.production.local
 public/npm-debug.log*
 public/yarn-debug.log*
 public/yarn-error.log*
+
+# local settings
+server/.env
